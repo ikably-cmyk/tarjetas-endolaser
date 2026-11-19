@@ -340,5 +340,7 @@
     setTimeout(()=>URL.revokeObjectURL(url),1500);
   });
 </script>
+<script>/* ¿Se abrió la tarjeta? Solo avisa a la agenda del consultorio con el código del enlace; no manda ningún dato del paciente. */
+(function(){try{var k=new URLSearchParams(location.search).get('k');if(k&&/^[A-Za-z0-9_-]{16,60}$/.test(k)){new Image().src='https://wa.endodonciaasistidaconlaser.com/h/t/'+k+'.gif';}}catch(e){}})();</script>
 </body>
 </html>
